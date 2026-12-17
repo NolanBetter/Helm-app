@@ -32,9 +32,9 @@
 - ✅ Splash screen on launch
 
 ## Notes
-- Data is stored separately on each device
-- To sync: use the Export Summary feature and share manually
-- Updates: when you update index.html on GitHub, it auto-updates on device next time user is online
+- Data is stored on-device; use **Device Sync** (your own devices) or **Family Sync** (shared modules) in Settings to sync
+- Auto-backup runs every launch (Settings › Backup) and before every update
+- Updates: when `index.html` and `version.json` are updated on GitHub, the app updates itself next time it's online
 
 ## Files in this package
 ```
@@ -43,3 +43,10 @@ manifest.json       — PWA config (name, colors, icons)
 service-worker.js   — Offline caching
 icons/              — App icons (all iOS + Android sizes)
 ```
+
+## License
+Copyright © 2026 NolanBetter. Helm is licensed under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0) — see [LICENSE](LICENSE).
+You may share and adapt it for non-commercial purposes with credit, under the same license.
+
+Embedded fonts (Syne, DM Sans, DM Mono) are licensed separately under the SIL Open Font License 1.1.

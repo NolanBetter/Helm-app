@@ -1,5 +1,5 @@
-/* Helm Service Worker — v26 */
-const CACHE = 'helm-v26';
+/* Helm Service Worker — v31 */
+const CACHE = 'helm-v31';
 const STATIC = ['./manifest.json'];
 
 self.addEventListener('install', e => {
